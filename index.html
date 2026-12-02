@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>FocusFlow｜待辦事項管理器</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="FocusFlow 首頁">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>FocusFlow</span>
+      </a>
+      <span class="phase-label">階段 1 <span aria-hidden="true">·</span> 待辦事項管理器</span>
+    </header>
+
+    <section class="todo-panel" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">把注意力放在當下</p>
+        <h1 id="page-title">今天要完成什麼？</h1>
+        <p class="subtitle">寫下待辦事項，一次專注完成一件事。</p>
+      </div>
+
+      <form class="todo-form" id="todo-form">
+        <label class="sr-only" for="todo-input">新增待辦事項</label>
+        <input
+          id="todo-input"
+          name="todo"
+          type="text"
+          placeholder="例如：整理工作桌"
+          autocomplete="off"
+          maxlength="200"
+          required
+        >
+        <button class="add-button" type="submit">
+          <span aria-hidden="true">＋</span>
+          <span>新增事項</span>
+        </button>
+      </form>
+
+      <section class="task-section" aria-label="待辦事項清單">
+        <div class="list-heading">
+          <h2>我的清單</h2>
+          <div class="task-counts" aria-live="polite" aria-atomic="true">
+            <span>共 <strong id="total-count">0</strong> 項</span>
+            <span class="count-divider" aria-hidden="true">/</span>
+            <span>未完成 <strong id="remaining-count">0</strong></span>
+          </div>
+        </div>
+
+        <p class="empty-state" id="empty-state">
+          <span class="empty-icon" aria-hidden="true">✓</span>
+          <span>清單還是空的，新增一件小事開始吧。</span>
+        </p>
+        <ul class="todo-list" id="todo-list" aria-label="待辦事項"></ul>
+      </section>
+    </section>
+
+    <footer class="footer-note">一步一步來，完成就很好。</footer>
+  </main>
+</body>
+</html>
