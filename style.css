@@ -247,6 +247,125 @@ h1 {
   list-style: none;
 }
 
+.focus-section {
+  margin-top: 36px;
+  padding: 24px;
+  background: #f8fbf9;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.focus-heading {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.focus-heading .eyebrow {
+  margin-bottom: 6px;
+}
+
+.focus-heading h2 {
+  margin-bottom: 0;
+  font-size: 18px;
+}
+
+.timer-display {
+  margin: 0;
+  color: var(--green-dark);
+  font-size: clamp(32px, 7vw, 42px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.focus-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#focus-task {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid #dfe7e1;
+  border-radius: 9px;
+}
+
+.test-mode {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.test-mode input {
+  margin: 0;
+  accent-color: var(--green);
+}
+
+.timer-status {
+  min-height: 22px;
+  margin: 16px 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.timer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.timer-button,
+.reset-button {
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.timer-button {
+  color: #fff;
+  background: var(--green);
+  border: 1px solid var(--green);
+}
+
+.timer-button:hover:not(:disabled) {
+  background: var(--green-dark);
+}
+
+.reset-button {
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid #dfe7e1;
+}
+
+.timer-button:disabled,
+.reset-button:disabled,
+.todo-toggle:disabled,
+.delete-button:disabled,
+#focus-task:disabled,
+.test-mode input:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.timer-actions [hidden] {
+  display: none;
+}
+
 .todo-item {
   min-height: 62px;
   padding: 10px 4px;
@@ -369,6 +488,10 @@ input:focus-visible {
   .task-counts {
     gap: 6px;
     font-size: 11px;
+  }
+
+  .focus-section {
+    padding: 20px 16px;
   }
 }
 
